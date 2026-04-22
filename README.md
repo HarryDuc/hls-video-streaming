@@ -41,8 +41,8 @@ Dependencies
 Follow these steps to install and run the application:
 
 ```bash
-git clone https://github.com/sushantrahate/hls-video-streaming-nodejs-ffmpeg.git
-cd hls-video-streaming-nodejs-ffmpeg
+git clone https://github.com/HarryDuc/hls-video-streaming
+cd hls-video-streaming
 npm Install
 npm run start
 ```
