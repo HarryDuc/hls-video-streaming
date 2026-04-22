@@ -1,0 +1,30 @@
+{
+  "videos": [
+    {
+      "video": "videos/ssdf/hls/master.m3u8",
+      "thumb": "videos/ssdf/thumbnail.webp",
+      "title": "ssdf",
+      "resolutions": [
+        "144p",
+        "240p",
+        "360p",
+        "480p",
+        "720p",
+        "1080p"
+      ]
+    },
+    {
+      "video": "videos/video 2 phút/hls/master.m3u8",
+      "thumb": "videos/video 2 phút/thumbnail.webp",
+      "title": "video 2 phút",
+      "resolutions": [
+        "144p",
+        "240p",
+        "360p",
+        "480p",
+        "720p",
+        "1080p"
+      ]
+    }
+  ]
+}

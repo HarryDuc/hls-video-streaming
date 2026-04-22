@@ -1,0 +1,25 @@
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# misc
+npm-debug.log
+testem.log
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+
+/node_modules/
+/temp-uploads/*
+/public/videos/*
+
+!/temp-uploads/.gitkeep
+!/public/videos/.gitkeep
